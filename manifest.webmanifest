@@ -1,0 +1,1 @@
+{"name":"Smart Task Reminder","short_name":"Reminders","description":"Plan tasks, get reminders and stay focused.","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#0f2547","theme_color":"#0f2547","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
